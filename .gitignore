@@ -1,9 +1,10 @@
 target/
 *.class
 .idea/
-.vscode/
 *.iml
+.vscode/
 .project
 .classpath
 .settings/
 .DS_Store
+Thumbs.db
