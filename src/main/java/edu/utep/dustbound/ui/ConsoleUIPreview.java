@@ -17,7 +17,7 @@ public class ConsoleUIPreview {
 
         while (running) {
 
-            ui.displayShop();
+            ui.displayShop(java.util.Collections.emptyList());
 
             String choice = ui.promptAction();
 
